@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566528394550",
+    "project_id": "taskflow-prod-2025",
+    "storage_bucket": "taskflow-prod-2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566528394550:android:7b2e6a50f738d6c63bdf97",
+        "android_client_info": {
+          "package_name": "com.example.todo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU4GLauGSf0O89FaL3nQuUhmtihDKm384"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
